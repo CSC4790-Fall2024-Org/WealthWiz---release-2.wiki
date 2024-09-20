@@ -6,3 +6,6 @@
 | 9/6/24  | Communicated scope and expectations of project as a team for effective sprints | OC  | 20 |
 | 9/7/24  | planned out potential learning modules for actual content of app | OC  | 30 |
 | 9/9/24  | Discussed techstack and researched swift vs react | IC  | 20 |
+| 9/11/24  | Discussed thematics of our app and plan for our demo release on Monday | IC  | 50 |
+| 9/13/24  | Continued work on Figma and worked with team on button workflow | IC/OC  | 35 |
+| 9/15/24  | Practiced Release demo 1 presentation with slides | IC  | 45 |
