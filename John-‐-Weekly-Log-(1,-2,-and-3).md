@@ -9,3 +9,6 @@
 | 9/11/24  | Discussed thematics of our app and plan for our demo release on Monday | IC  | 50 |
 | 9/13/24  | Continued work on Figma and worked with team on button workflow | IC/OC  | 35 |
 | 9/15/24  | Practiced Release demo 1 presentation with slides | IC  | 45 |
+| 9/17/24  | Reflected on presentation and outlined Release 2 approach with team | OC  | 60 |
+| 9/18/24  | Worked on course structure and content | OC | 90 |
+| 9/20/24  | Began converting Figma workflow onto React to discuss process with team on Monday | OC  | 50 |
