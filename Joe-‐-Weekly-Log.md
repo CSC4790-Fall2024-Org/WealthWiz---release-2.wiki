@@ -19,6 +19,12 @@
 | 9/13-15/24  | Worked on Figma board and helped finalize Release 1 demo| IC| 60|
 | 9/14-15/24  | Created presentation, structure, and slides for release 1| IC| 30|
 
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/18  | Helped troubleshoot Github firebase set up with Finbar | IC | 30|
+| 9/18  | Worked with team to finalize figma set up and continue react/firebase set up  | OC  | 60 |
+| 9/20 | Talked with outside friends about the app to curate ideas for courses and affective structuring  | OC  | 30|
+
 
 
 
