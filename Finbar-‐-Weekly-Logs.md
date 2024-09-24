@@ -21,8 +21,6 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/11/24  | created Figma board and brainstormed design | IC  | 45min  |
-| 9/11/24  | set-up firebase and connected it to react  | OC  | 2hr  |
-| 9/13/24  | worked on Figma  | IC  | 45min  |
-| 9/15/24  | finalized Figma board and worked on presentation  | OC  | 1hr  |
-| 9/16/24  | presented project and documented feedback  | IC  | 45min  |
+| 9/18/24  | fixed github issues and grabbed code from figma  | IC  | 45min  |
+| 9/20/24  | worked on creating puzzles/user stories  | IC  | 45min  |
+| 9/23/24  | made a detailed list of things we missed on Release 1  | IC  | 45min  |
