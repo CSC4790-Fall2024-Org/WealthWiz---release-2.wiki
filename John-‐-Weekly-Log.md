@@ -12,3 +12,8 @@
 | 9/17/24  | Reflected on presentation and outlined Release 2 approach with team | OC  | 60 |
 | 9/18/24  | Worked on course structure and content | OC | 90 |
 | 9/20/24  | Began converting Figma workflow onto React to discuss process with team on Monday | OC  | 50 |
+| 9/23/24  | Delegated Demo 1 areas that we missed and addressed a couple of the bullets | IC  | 50 |
+| 9/25/24  | Digested Demo 1 grade and how we can each improve| IC | 50 |
+| 9/26/24  | Discussed and outlined react page set up and researched Figma to React transition| OC | 75 |
+| 9/27/24  | Re-set up our react native app to more easily connect to FireBase backend | IC  | 50 |
+| 9/29/24  | Set up various pages in react dev as general shell| OC | 60 |
