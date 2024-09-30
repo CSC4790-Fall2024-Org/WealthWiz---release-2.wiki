@@ -25,6 +25,14 @@
 | 9/18  | Worked with team to finalize figma set up and continue react/firebase set up  | OC  | 60 |
 | 9/20 | Talked with outside friends about the app to curate ideas for courses and affective structuring  | OC  | 30|
 
+Log 5
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 9/25  | Set up new react and expo apps on my local machine | IC | 45|
+| 9/26  | Researched deployment methods, deleted first two projects and made current react native app. Pushed to GitHub  | OC  | 60 |
+| 9/27 | Researched google firebase linking and created a new project with authentication on my account  | OC  | 30|
+| 9/27-28 | Deployed react native application on Expo go, got it all working | OC | 30 |
+
 
 
 
