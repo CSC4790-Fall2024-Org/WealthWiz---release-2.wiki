@@ -1,7 +1,7 @@
 Project Abstract
 Joe, John, Finbar, Nick
 
-For our project, we are creating a mobile application that helps young individuals learn about their personal finances in an interactive, “gamified” and accessible way. When thinking through the ideology behind our app, we identified that many students and young adults want to learn about the critical/important financial skills and best practices, but often cannot (or do not) make the effort to learn it. The current models of learning, such as newspaper articles, expensive courses, and confusing terms and jargon do not lend themselves well to the college schedule and learning preferences.
+For our project, we are creating a mobile application that helps young individuals learn about their personal finances in an interactive, “gamified” and accessible way. When thinking through the ideology behind our app, we identified that many students and young adults want to learn about the critical/important financial skills and best practices, but often cannot (or do not) make the effort to learn it. Many youth do not have the access to schools or learning resources to learn about their finances. The current models of learning, such as newspaper articles, expensive courses, and confusing terms and jargon do not lend themselves well to the college schedule and learning preferences.
 
 Our application will contain multiple financial courses in topics like credit, investing, savings/retirement, and budgeting. The material will be simple and easy to understand for college students, while informing users on best practices in these areas and explanations why. The courses will also focus on how certain financial tools apply to future adult life and why they are important. 
 
