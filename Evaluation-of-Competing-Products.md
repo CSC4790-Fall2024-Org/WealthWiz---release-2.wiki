@@ -1,0 +1,1 @@
+From our research we have found loads of finance apps that help in all categories from budgeting to stock market advice/learning to 
