@@ -10,3 +10,9 @@
 * After a prolonged discussion, nailed down our import plan for transferring the Figma to our project via Locofy
 * Started mapping out our first course
 * After project was exported via Locofy, began the first steps of Firebase linking
+
+**OOC Meeting Sunday, 10/6**
+* Discussed Release 2 presentation and demo plan
+* Reviewed the firebase linking
+* Spent a while troubleshooting Git issues and trying to push the firebase work to the rest of the team
+* Went over deliverables and the design diagram 
