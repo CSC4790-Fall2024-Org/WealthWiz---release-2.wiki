@@ -1,9 +1,11 @@
+Log 1
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/2/24  | Brainstormed names and logo ideas  | OC  | 20|
 | 9/3/24  | Finalized/continued discussions on app structure and theming  | OC | 30|
 | 9/3/24  | Created GitHub, group, project, team, repo, and set up Wiki | IC | 30 |
 
+Log 2
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/9/24  | Created the repository code base and began importing packages for React Native  | OC  | 45|
@@ -11,6 +13,7 @@
 | 9/7/24  | Documented tech stack and application flow, including database implications and full stack requirements| OC | 30|
 | 9/7/24  | Continued brainstorming app design and name| OC | 10|
 
+Log 3
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/11/24  | Brainstormed tasks for our weekly sprint and outlined our planning process  | OC  | 45|
@@ -19,6 +22,7 @@
 | 9/13-15/24  | Worked on Figma board and helped finalize Release 1 demo| IC| 60|
 | 9/14-15/24  | Created presentation, structure, and slides for release 1| IC| 30|
 
+Log 4
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/18  | Helped troubleshoot Github firebase set up with Finbar | IC | 30|
@@ -32,6 +36,25 @@ Log 5
 | 9/26  | Researched deployment methods, deleted first two projects and made current react native app. Pushed to GitHub  | OC  | 60 |
 | 9/27 | Researched google firebase linking and created a new project with authentication on my account  | OC  | 30|
 | 9/27-28 | Deployed react native application on Expo go, got it all working | OC | 30 |
+
+Log 6
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+|9/30|Create a release 2 checklist to hold team accountable for completion tasks | IC | 10| 
+|9/30|Worked on/completed many release 1 artifacts that we did not yet have | OC| 30| 
+|10/2| Set up a Firebase account and created a project on my console| OC| 30| 
+|10/4| Troubleshooted Github and path  Issues in class| IC| 20| 
+|10/4| Linked the Firebase to our Expo account, integrated it into our register and Log In Screens | IC| 280 | 
+
+
+
+
+
+
+
+
+
+
 
 
 
