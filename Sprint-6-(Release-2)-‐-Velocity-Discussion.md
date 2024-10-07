@@ -1,0 +1,3 @@
+**Velocity Discussion**
+
+So far in our project, we have not been able to determine a true velocity quite yet. I think that the reason for this is because we have focused on a variety of different things thus far. Additionally, we have spent most of our time thus far creating the project and getting the project set up rather than developing further features and pages onto our app. We think that we will be able to get a better sense of velocity once we have done some more work in our Expo app rather than in Figma.
