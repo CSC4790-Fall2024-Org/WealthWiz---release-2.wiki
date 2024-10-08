@@ -17,3 +17,6 @@
 | 9/26/24  | Discussed and outlined react page set up and researched Figma to React transition| OC | 75 |
 | 9/27/24  | Re-set up our react native app to more easily connect to FireBase backend | IC  | 50 |
 | 9/29/24  | Set up various pages in react dev as general shell| OC | 60 |
+| 10/3/24  | Researched Locafy connection process and worked with team to integrate | OC | 90 |
+| 10/5/24  | Release 2 tasks work and page development, also made plan for course development for post-Release 2 timeline| IC  | 180 |
+| 10/6/24  | Tied up loose ends of presentation and release 2 tasks| OC | 120 |
