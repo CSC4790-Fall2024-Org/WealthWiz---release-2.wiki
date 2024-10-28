@@ -43,8 +43,13 @@ Log 6
 |9/30|Create a release 2 checklist to hold team accountable for completion tasks | IC | 10| 
 |9/30|Worked on/completed many release 1 artifacts that we did not yet have | OC| 30| 
 |10/2| Set up a Firebase account and created a project on my console| OC| 30| 
-|10/4| Troubleshooted Github and path  Issues in class| IC| 20| 
+|10/4| Troubleshooted GitHub and path  Issues in class| IC| 20| 
 |10/4| Linked the Firebase to our Expo account, integrated it into our register and Log In Screens | IC| 280 | 
+
+Log 7
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+
 
 
 
