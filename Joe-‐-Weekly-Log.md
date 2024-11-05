@@ -53,13 +53,16 @@ Log 7
 |10/8|Fixed my Github issues in office hours, pushed new/current firebase materials|IC|115| 
 |10/10|Finalized mapping out the structure of course with all pages and components |OC|30| 
 
+Log 8
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/14 | Created folders and pages for course one and added to App.js |IC | 45 |
 | 10/15 | Met with Finbar to discuss our coding practices and how to implement his previously made components. Worked on page structure | OC| 120 |
-| 10/16 - 10/18 | Updated course pages with a mock question and added other functional features |IC | 45 |
+| 10/16 - 10/18 | Updated course pages with a mock question and added other functional features. Pushed a lot of code |IC | 90|
 
-
+Log 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| 11/5 | Completely reformatted and added many functional features to Module 1. Added progress bar, button opacity, and question popdowns/formatting, and many other features  |IC | 120 |
 
 
 
