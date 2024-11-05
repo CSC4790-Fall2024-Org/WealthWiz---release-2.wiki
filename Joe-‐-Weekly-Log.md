@@ -62,6 +62,7 @@ Log 8
 
 Log 9
 | Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
 | 11/5 | Completely reformatted and added many functional features to Module 1. Added progress bar, button opacity, and question popdowns/formatting, and many other features  |IC | 120 |
 
 
