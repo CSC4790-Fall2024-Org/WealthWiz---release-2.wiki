@@ -49,7 +49,7 @@
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/14/24  | worked on VS code  | IC  | 45min  |
-| 10/16/24  | worked on VS code  | IC  | 5hrs  |
+| 10/16/24  | worked on VS code  | IC  | 45min  |
 | 10/18/24  | worked on VS code | IC  | 45min  |
 
 | Date | Task Description | IC / OC | Time Spent (min)|
