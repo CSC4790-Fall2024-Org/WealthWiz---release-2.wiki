@@ -39,3 +39,27 @@
 | 10/4/24  | began editing imported Locofy code | IC  | 45min  |
 | 10/5/24  | editing react project, creating flex components, touching up UI | OC  | 5hrs |
 | 10/6/24  | merged firebase components with latest project features | OC  | 3hrs  |
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/7/24  | worked on VS code  | IC  | 45min  |
+| 10/9/24  | worked on VS code  | IC  | 45min  |
+| 10/11/24  | worked on VS code | IC  | 45min  |
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/14/24  | worked on VS code  | IC  | 45min  |
+| 10/16/24  | worked on VS code  | IC  | 5hrs  |
+| 10/18/24  | worked on VS code | IC  | 45min  |
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/21/24  | planned out tasks  | IC  | 45min  |
+| 10/23/24  | discussed and began mapping out courses  | IC  | 45min  |
+| 10/25/24  | created new Figma screens  | IC  | 45min  |
+
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24  | worked on Figma  | IC  | 45min  |
+| 10/30/24  | worked on Figma | OC  | 4hrs  |
+| 10/1/24  | worked on Figma | IC  | 45min  |
