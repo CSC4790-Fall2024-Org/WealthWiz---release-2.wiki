@@ -1,50 +1,61 @@
 Week 1
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 8/30/24  | Outlined ideas and discussed project scope | IC  | 30 |
-| 9/2/24  | Organized structure and platform outlook | OC  | 20  |
-| 9/3/24  | Navigated the project GitHub and streamlined abstract | OC  | 30 |
+| 8/30/24 | Outlined ideas and discussed project scope | IC  | 30 |
+| 9/2/24 | Organized structure and platform outlook | OC  | 20  |
+| 9/3/24 | Navigated the project GitHub and streamlined abstract | OC  | 30 |
 
 Week 2
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/6/24  | Communicated scope and expectations of project as a team for effective sprints | OC  | 20 |
-| 9/7/24  | planned out potential learning modules for actual content of app | OC  | 30 |
-| 9/9/24  | Discussed techstack and researched swift vs react | IC  | 20 |
+| 9/6/24 | Communicated scope and expectations of project as a team for effective sprints | OC  | 20 |
+| 9/7/24 | planned out potential learning modules for actual content of app | OC  | 30 |
+| 9/9/24 | Discussed techstack and researched swift vs react | IC  | 20 |
 
 Week 3
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/11/24  | Discussed thematics of our app and plan for our demo release on Monday | IC  | 50 |
-| 9/13/24  | Continued work on Figma and worked with team on button workflow | IC/OC  | 35 |
-| 9/15/24  | Practiced Release demo 1 presentation with slides | IC  | 45 |
+| 9/11/24 | Discussed thematics of our app and plan for our demo release on Monday | IC  | 50 |
+| 9/13/24 | Continued work on Figma and worked with team on button workflow | IC/OC  | 35 |
+| 9/15/24 | Practiced Release demo 1 presentation with slides | IC  | 45 |
 
 Week 4
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/17/24  | Reflected on presentation and outlined Release 2 approach with team | OC  | 60 |
-| 9/18/24  | Worked on course structure and content | OC | 90 |
-| 9/20/24  | Began converting Figma workflow onto React to discuss process with team on Monday | OC  | 50 |
+| 9/17/24 | Reflected on presentation and outlined Release 2 approach with team | OC  | 60 |
+| 9/18/24 | Worked on course structure and content | OC | 90 |
+| 9/20/24 | Began converting Figma workflow onto React to discuss process with team on Monday | OC  | 50 |
 
 Week 5
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/23/24  | Delegated Demo 1 areas that we missed and addressed a couple of the bullets | IC  | 50 |
-| 9/25/24  | Digested Demo 1 grade and how we can each improve| IC | 50 |
-| 9/26/24  | Discussed and outlined react page set up and researched Figma to React transition| OC | 75 |
-| 9/27/24  | Re-set up our react native app to more easily connect to FireBase backend | IC  | 50 |
+| 9/23/24 | Delegated Demo 1 areas that we missed and addressed a couple of the bullets | IC  | 50 |
+| 9/25/24 | Digested Demo 1 grade and how we can each improve| IC | 50 |
+| 9/26/24 | Discussed and outlined react page set up and researched Figma to React transition| OC | 75 |
+| 9/27/24 | Re-set up our react native app to more easily connect to FireBase backend | IC  | 50 |
 
 Week 6
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/29/24  | Set up various pages in react dev as general shell| OC | 60 |
-| 10/3/24  | Researched Locafy connection process and worked with team to integrate | OC | 90 |
-| 10/5/24  | Release 2 tasks work and page development, also made plan for course development for post-Release 2 timeline| IC  | 180 |
-| 10/6/24  | Tied up loose ends of presentation and release 2 tasks| OC | 120 |
+| 9/29/24 | Set up various pages in react dev as general shell | OC | 60 |
+| 10/3/24 | Researched Locafy connection process and worked with team to integrate | OC | 90 |
+| 10/5/24 | Release 2 tasks work and page development, also made plan for course development for post-Release 2 timeline| IC  | 180 |
+| 10/6/24 | Tied up loose ends of presentation and release 2 tasks| OC | 120 |
 
 Week 7
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 9/29/24  | Set up various pages in react dev as general shell| OC | 60 |
-| 9/29/24  | Set up various pages in react dev as general shell| OC | 60 |
-| 9/29/24  | Set up various pages in react dev as general shell| OC | 60 |
+| 10/21/24 | Worked with team to determine course structure and page format | IC/OC | 120 |
+| 10/23/24 | Solved GitHub issues that Joe and I were dealing with, Mac to Windows issues | OC | 150 |
+| 10/24/24 | Course content work | OC | 180 |
+
+Week 8
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 10/28/24 | Revised course structure and planned out modules | IC | 50 |
+| 10/29/24 | Worked on Module 1, Module 2, and Module 3 content | OC | 180 |
+| 11/2/24  | Worked with Finbar on aesthetic update | OC | 100 |
+
+Week 9
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
