@@ -63,7 +63,26 @@ Log 8
 Log 9
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 11/5 | Completely reformatted and added many functional features to Module 1. Added progress bar, button opacity, and question popdowns/formatting, and many other features  |IC | 120 |
+| 10/30 | Completely reformatted and added many functional features to Module 1. Added progress bar, button opacity, and question popdowns/formatting, and many other features  |IC | 120 |
+| 11/1 | Met with team to discuss new functionality and tweaked my code depending on what the group wanted for specific formatting things | IC | 50 |
+
+Log 10
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/5 | Completely reformatted and added many functional features to Module 1. Added progress bar, button opacity, and question popdowns/formatting, and many other features |IC | 120 |
+|11/6| Continued work on Module pages, trying to duplicate it to modules 2-4 | IC | 45 |
+|11/6| Troubleshooted node module issues in class | IC | 30 |
+|11/8| Made some functional changes to M1 and the rest of them as I did throughout the week | IC | 45 |
+
+
+
+Log 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/11 | Made major progress on firebase linking for M1. Used firestone to link M1 and reload progress on log in | IC | 120 |
+| 11/13 | Merged branches with finbar in class and resolved issues. Shared my work and applied firebase functionality to all other course modules. | IC | 50 |
+
+
 
 
 
