@@ -56,9 +56,9 @@ Log 7
 Log 8
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/14 | Created folders and pages for course one and added to App.js |IC | 45 |
-| 10/15 | Met with Finbar to discuss our coding practices and how to implement his previously made components. Worked on page structure | OC| 120 |
-| 10/16 - 10/18 | Updated course pages with a mock question and added other functional features. Pushed a lot of code |IC | 90|
+| 10/21 | Created folders and pages for course one and added to App.js |IC | 45 |
+| 10/22 | Met with Finbar to discuss our coding practices and how to implement his previously made components. Worked on page structure | OC| 120 |
+| 10/22 - 10/26 | Updated course pages with a mock question and added other functional features. Pushed a lot of code |IC | 90|
 
 Log 9
 | Date | Task Description | IC / OC | Time Spent (min)|
