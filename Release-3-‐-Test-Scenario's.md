@@ -12,7 +12,7 @@ Below is a description of our tests that we ran throughout release 3. These are 
 
 **Tests In Progress**
 |Begin Testing Date| Test Description | Pass/Fail Status | 
-|--------|---------|------------|-------------|
+|--------|---------|------------|
 |10/31| Module progress reflecting on course homepage app | FAIL |
 |11/14| Firestore tracking module completion boolean data | FAIL |
 |10/17| Module 2 completion loading right away in course home page after prev mod completion | FAIL |
