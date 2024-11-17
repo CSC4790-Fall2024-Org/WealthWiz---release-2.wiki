@@ -2,7 +2,7 @@ Below is a description of our tests that we ran throughout release 3. These are 
 
 **Completed Tests:**
 |Date Passed| Test Description | Pass/Fail Status | 
-|--------|---------|------------|-------------|
+|-----------|------------------|------------------|
 |10/2|Test log-in with a correct existing account | PASS| 
 |10/2|Test log-in with a non existing user account |PASS| 
 |10/3|Account registration on app then log in with that acc | PASS| 
