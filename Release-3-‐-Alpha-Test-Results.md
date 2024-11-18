@@ -1,8 +1,9 @@
-**Release 3 - WealthWiz Alpha Test Results**
-Joe, Finbar, Nick, John
+**Release 3 - WealthWiz Alpha Test Results** Joe, Finbar, Nick, John
 
 **Tester 1 - Caleb (friend of Joe and Finbar, senior in VSB**
 _Time Spent Testing:_ About 10 minutes 
+***
+
 _Positive Feedback:_
 * Great flow through the app, nice progression of steps
 * Like the content that you have in there. Seems to make sense for a module and for the broader course
