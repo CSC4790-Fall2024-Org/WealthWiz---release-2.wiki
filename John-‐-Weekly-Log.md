@@ -34,42 +34,41 @@ Week 5
 | 9/26/24 | Discussed and outlined react page set up and researched Figma to React transition| OC | 75 |
 | 9/27/24 | Re-set up our react native app to more easily connect to FireBase backend | IC  | 50 |
 
-Week 6
+Week 6/7
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 9/29/24 | Set up various pages in react dev as general shell | OC | 60 |
 | 10/3/24 | Researched Locafy connection process and worked with team to integrate | OC | 90 |
 | 10/5/24 | Release 2 tasks work and page development, also made plan for course development for post-Release 2 timeline| IC  | 180 |
 | 10/6/24 | Tied up loose ends of presentation and release 2 tasks| OC | 120 |
+| 10/8/24 | Course structure work / planning | OC | 60 |
 
-Week 7
+Week 8
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/21/24 | Worked with team to determine course structure and page format | IC/OC | 120 |
 | 10/23/24 | Solved GitHub issues that Joe and I were dealing with, Mac to Windows issues | OC | 150 |
 | 10/24/24 | Course content work | OC | 180 |
 
-Week 8
+Week 9
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/28/24 | Revised course structure and planned out modules | IC | 50 |
 | 10/29/24 | Worked on Module 1, Module 2, and Module 3 content | OC | 180 |
 | 11/2/24  | Worked with Finbar on aesthetic update | OC | 100 |
 
-Week 9
-| Date | Task Description | IC / OC | Time Spent (min)|
-| 11/3/24 | Continued UI work | OC | 120 |
-| 11/6/24 | Adjusted Course structure and content modules | IC/OC | 100 |
-| 11/8/24 | Content work | OC | 200 |
-
 Week 10
 | Date | Task Description | IC / OC | Time Spent (min)|
-| 11/9/24 | Worked on quiz questions for modules | OC | 120 |
-| 11/13/24 | Quiz question connection to progress tracking | IC/OC | 100 |
-| 11/16/24 | Adjusted UI for Module content and continued content work | OC | 200 |
+| ------------- | ------------- |------------- | ------------- |
+| 11/3/24 | Continued UI work | OC | 120 |
+| 11/6/24 | Adjusted Course structure and content modules | IC/OC | 100 |
+| 11/8/24 | Worked on quiz questions for modules | OC | 200 |
+| 11/9/24 | Quiz question connection to progress tracking | IC/OC | 100 |
 
 Week 11
 | Date | Task Description | IC / OC | Time Spent (min)|
-| 11/3/24 | Continued UI work | OC | 120 |
-| 11/6/24 | Adjusted Course structure and content modules | IC/OC | 100 |
-| 11/8/24 | Content work | OC | 200 |
+| ------------- | ------------- |------------- | ------------- |
+| 11/9/24 | Worked on quiz questions for modules | OC | 120 |
+| 11/13/24 | Separated M1, M2, and M3 content and implemented some feedback from team and Alpha testers | IC/OC | 120 |
+| 11/16/24 | Created M4 content and refined questions | OC | 180 |
+| 11/17/24 | Heavy revisions of content and quiz questions, pushed to dev branch and worked through some bugs | OC | 300 |
