@@ -58,4 +58,18 @@ Week 8
 
 Week 9
 | Date | Task Description | IC / OC | Time Spent (min)|
-| ------------- | ------------- |------------- | ------------- |
+| 11/3/24 | Continued UI work | OC | 120 |
+| 11/6/24 | Adjusted Course structure and content modules | IC/OC | 100 |
+| 11/8/24 | Content work | OC | 200 |
+
+Week 10
+| Date | Task Description | IC / OC | Time Spent (min)|
+| 11/9/24 | Worked on quiz questions for modules | OC | 120 |
+| 11/13/24 | Quiz question connection to progress tracking | IC/OC | 100 |
+| 11/16/24 | Adjusted UI for Module content and continued content work | OC | 200 |
+
+Week 11
+| Date | Task Description | IC / OC | Time Spent (min)|
+| 11/3/24 | Continued UI work | OC | 120 |
+| 11/6/24 | Adjusted Course structure and content modules | IC/OC | 100 |
+| 11/8/24 | Content work | OC | 200 |
