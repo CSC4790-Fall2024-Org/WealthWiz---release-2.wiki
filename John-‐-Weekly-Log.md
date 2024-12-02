@@ -72,3 +72,10 @@ Week 11
 | 11/13/24 | Separated M1, M2, and M3 content and implemented some feedback from team and Alpha testers | IC/OC | 120 |
 | 11/16/24 | Created M4 content and refined questions | OC | 180 |
 | 11/17/24 | Heavy revisions of content and quiz questions, pushed to dev branch and worked through some bugs | OC | 300 |
+
+Week 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/18/24 | Finalized content section and delivered Release 3 | IC/OC | 60 |
+| 11/20/24 | Refined quiz and adjusted course mod progression | IC/OC | 150 |
+| 11/21/24 | Worked with Nick on memory game / poster work | OC | 210 |
