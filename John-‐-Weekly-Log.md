@@ -79,3 +79,9 @@ Week 12
 | 11/18/24 | Finalized content section and delivered Release 3 | IC/OC | 60 |
 | 11/20/24 | Refined quiz and adjusted course mod progression | IC/OC | 150 |
 | 11/21/24 | Worked with Nick on memory game / poster work | OC | 210 |
+
+Week 13
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 11/25/24 | Worked on Poster | OC | 90 |
+| 11/30/24 | Slides and Lighting talk prep | OC | 120 |
