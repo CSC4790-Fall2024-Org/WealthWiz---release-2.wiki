@@ -1,15 +1,36 @@
 # Final Release Report: WealthWiz
 **By Joe Fantasia, Finbar McCarron, John Djourp and Nick Spencer**
-## 1. Final Artifact Links
-### 1.1: Final Abstract
-### 1.2: Final Poster
-### 1.3: Lightning Talk
-### l.4: Project Management
-### 1.5: Final Demo Video
+## 1. Final Artifact Links:
+### 1.1: Final Abstract:
+### 1.2: Final Poster:
+### 1.3: Lightning Talk:
+### l.4: Project Management:
+### 1.5: Final Demo Video:
 
 ## 2. Requirements
+### 2.1: Key User Stories:
+### 2.2: Requirements Analysis Artifact:
 
+## 3. Scope Adjustments
 
+## 4. Risks
+
+## 5. Design
+### 5.1: Design Narritive
+### 5.2: Design Diagram(s)
+
+## 6. Implementation
+### 6.1: Development Environment
+### 6.2: Implementation Challenges
+### 6.3: Code Samples
+### 6.4: User Interface
+
+## 7. Testing
+### 7.1: Test Scenarios
+### 7.2: Alpha Test Results
+### 7.3: Known Issues
+
+## 8. Future Plans for the Project
 
 ## 9. Project Retrospective
 ### A. Reflection
