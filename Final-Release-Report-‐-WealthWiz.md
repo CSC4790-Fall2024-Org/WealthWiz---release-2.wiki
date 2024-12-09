@@ -8,4 +8,5 @@
 * Some of the lessons that we learned are: the importance of planning ahead, creating a blueprint and plan of the project before development (seen in our course/module planning and Figma UI design
 
 ### B. Curriculum
+* We found that many of the topics in 2053 were especially useful, as the class taught us how to create an Expo go project, code in VS Code, and develop our UI and CSS/JavaScript in the react native framework. The concepts of Agile development, importance of planning, and delegation from 4700 really helped us create our app and accomplish our goals
 * 
