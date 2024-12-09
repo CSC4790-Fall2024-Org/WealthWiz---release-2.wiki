@@ -42,5 +42,5 @@
 * We found that many of the topics in 2053 were especially useful, as the class taught us how to create an Expo go project, code in VS Code, and develop our UI and CSS/JavaScript in the react native framework. The concepts of Agile development, importance of planning, and delegation from 4700 really helped us create our app and accomplish our goals.
 * Some additional topics that may be helpful to include in some of the earlier software development courses is more information on the backend aspect of application development. We all found that we struggled with this because we felt like we did not learn how to link a project to the backend like we did for front-end development. I think learning those skills in SWE or platform could be very benificial
 
-** C. Advice**
+**C. Advice**
 * Our advice to the next group of students is to pick a topic/problem that you relate to and are personably be motivated to solve. We found success on our project because we all related to the mission of our app and were passionate about the subject matter. This allowed us to make great progress on our development and have an enjoyable development process. It also allowed us to generate new ideas that simply came about due to our related experiences and passion for the area!
