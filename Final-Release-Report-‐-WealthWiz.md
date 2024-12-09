@@ -4,7 +4,7 @@
 ### 1.1: Final Abstract:
 ### 1.2: Final Poster:
 ### 1.3: Lightning Talk:
-### l.4: Project Management:
+### 1.4: Project Management:
 ### 1.5: Final Demo Video:
 
 ## 2. Requirements
