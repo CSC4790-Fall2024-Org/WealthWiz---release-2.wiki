@@ -1,12 +1,15 @@
 # Final Release Report: WealthWiz
 **By Joe Fantasia, Finbar McCarron, John Djourp and Nick Spencer**
 
-## Project Retrospective
+## 9. Project Retrospective
 ### A. Reflection
 * One thing that went well was the amount of progress that we were able to make this semester, especially the second half. We completed many tasks that at first seemed too ambitious. 
 * One thing that could be improved was the pace of our work flow. Often times we would spend way more time on the project in the days leading up to the realize than during the other sprints in the semester. This caused some things to be rushed, so we could have improved the consistency with our work and not procrastinate as much.
 * Some of the lessons that we learned are: the importance of planning ahead, creating a blueprint and plan of the project before development (seen in our course/module planning and Figma UI design
 
 ### B. Curriculum
-* We found that many of the topics in 2053 were especially useful, as the class taught us how to create an Expo go project, code in VS Code, and develop our UI and CSS/JavaScript in the react native framework. The concepts of Agile development, importance of planning, and delegation from 4700 really helped us create our app and accomplish our goals
-* 
+* We found that many of the topics in 2053 were especially useful, as the class taught us how to create an Expo go project, code in VS Code, and develop our UI and CSS/JavaScript in the react native framework. The concepts of Agile development, importance of planning, and delegation from 4700 really helped us create our app and accomplish our goals.
+* Some additional topics that may be helpful to include in some of the earlier software development courses is more information on the backend aspect of application development. We all found that we struggled with this because we felt like we did not learn how to link a project to the backend like we did for front-end development. I think learning those skills in SWE or platform could be very benificial
+
+### C. Advice
+* Our advice to the next group of students is to pick a topic/problem that you relate to and are personably be motivated to solve. We found success on our project because we all related to the mission of our app and were passionate about the subject matter. This allowed us to make great progress on our development and have an enjoyable development process. It also allowed us to generate new ideas that simply came about due to our related experiences and passion for the area!
