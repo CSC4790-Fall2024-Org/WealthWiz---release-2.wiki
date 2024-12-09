@@ -1,11 +1,11 @@
 # Final Release Report: WealthWiz
 **By Joe Fantasia, Finbar McCarron, John Djourp and Nick Spencer**
 ## 1. Final Artifact Links
-* 1.1: Final Abstract
-* 1.2: Final Poster
-* 1.3: Lightning Talk
-* l.4: Project Management
-* 1.5: Final Demo Video
+### * 1.1: Final Abstract
+### * 1.2: Final Poster
+### * 1.3: Lightning Talk
+### * l.4: Project Management
+### * 1.5: Final Demo Video
 
 ## 2. Requirements
 
