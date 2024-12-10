@@ -23,7 +23,7 @@ Links to our "Assessment of Stakeholders" Artifact from Release 1
 Throughout our project, we had a few major scope adjustments that we made. Relatively quickly into development, we realized that our original plan of developing multiple financial courses was not realistic in a semester, so we decided to focus on one course. While we wanted to provide our users with a range of topics they could learn from, we realized that achieving that would be unrealistic in our time frame. Another scope adjustment that we made was with the target market of WealthWiz. When we first developed our vision for the app, we wanted it to be targeted for college and high school students, but around the time of release 2 changed that to simply a younger and non-finance focused market. We did not want to make someone too specific, so we had different development priorities in mind. Finally, we originally planned for 3 learning modules in our course, but realized we could develop more, so we created more content for our first course than originally intended. 
 
 
-## [Risks](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Risk-Identification-and-Mitigation-Plan)
+## [4: Risks](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Risk-Identification-and-Mitigation-Plan)
 
 ## 5. Design
 ### 5.1: Design Narrative
