@@ -9,7 +9,7 @@ feel like a game rather than a chore. Modeled after apps like Duolingo and Brill
 targets a younger and broader user base than traditional financial education methods by 
 teaching through fun and interactive methods catered to deliver an enjoyable & effective 
 learning experience.
-### [1.2: Final Poster](poster/WealthWizPoster.JPG)
+### [1.2: Final Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/WealthWizPoster.JPG)
 ### 1.3: Lightning Talk:
 ### 1.4: Project Management:
 ### 1.5: Final Demo Video:
