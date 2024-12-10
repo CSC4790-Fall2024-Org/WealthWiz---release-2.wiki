@@ -2,6 +2,13 @@
 **By Joe Fantasia, Finbar McCarron, John Djourp and Nick Spencer**
 ## 1. Final Artifact Links:
 ### 1.1: Final Abstract:
+WealthWiz is a mobile application that helps users learn about personal finance through 
+a gamified user experience that aims to “sneak in learning”. Through fun puzzles, daily 
+streaks, an item store, mini games and more, WealthWiz makes learning about personal finance 
+feel like a game rather than a chore. Modeled after apps like Duolingo and Brilliant, WealthWiz 
+targets a younger and broader user base than traditional financial education methods by 
+teaching through fun and interactive methods catered to deliver an enjoyable & effective 
+learning experience.
 ### 1.2: Final Poster:
 ### 1.3: Lightning Talk:
 ### 1.4: Project Management:
