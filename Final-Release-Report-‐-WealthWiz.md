@@ -10,21 +10,28 @@ targets a younger and broader user base than traditional financial education met
 teaching through fun and interactive methods catered to deliver an enjoyable & effective 
 learning experience.
 ### [1.2: Final Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/WealthWizPoster.JPG)
-### 1.3: Lightning Talk:
-### 1.4: Project Management:
+### [1.3: Lightning Talk:](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/WealthWiz%20Lightning%20Talk.pptx)
+### [1.4: Project Management:](https://github.com/orgs/CSC4790-Fall2024-Org/projects/10/views/1)
 ### 1.5: Final Demo Video:
 
 ## 2. Requirements
 ### 2.1: Key User Stories:
-### 2.2: Requirements Analysis Artifact:
+### [2.2: Requirements Analysis Artifact:](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Assessment-of-Stakeholders)
+Links to our "Assessment of Stakeholders" Artifact from Release 1
 
 ## 3. Scope Adjustments
+Throughout our project, we had a few major scope adjustments that we made. Relatively quickly into development, we realized that our original plan of developing multiple financial courses was not realistic in a semester, so we decided to focus on one course. While we wanted to provide our users with a range of topics they could learn from, we realized that achieving that would be unrealistic in our time frame. Another scope adjustment that we made was with the target market of WealthWiz. When we first developed our vision for the app, we wanted it to be targeted for college and high school students, but around the time of release 2 changed that to simply a younger and non-finance focused market. We did not want to make someone too specific, so we had different development priorities in mind. Finally, we originally planned for 3 learning modules in our course, but realized we could develop more, so we created more content for our first course than originally intended. 
 
-## 4. Risks
+
+## [Risks](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Risk-Identification-and-Mitigation-Plan)
 
 ## 5. Design
-### 5.1: Design Narritive
-### 5.2: Design Diagram(s)
+### 5.1: Design Narrative
+WealthWiz begins by prompting the user to either log in or register for an account. After going through one more page for each option, the data imputed by the user gets sent to the Firebase authentication service backend to provide authentication services to the user-imputed data. This interaction is either a authentication check (for the log-in), or a new data entry in the authentication and Firestone database. That information is then sent back to the application, either denying or permitting entry into the further pages. The user is then taken to a home screen, where they can either click into the item shop & friend look-up screens, or click into our first course. When the user clicks into the first course, they are taken to a course home page with the ability to complete one module. Each time the home page or any module page is loaded, there is a data sent to and from our Firestore database of how much progress that particular user/account has made on that specific course. The user can navigate between their available modules, course home page, account homepage, and subsequent general pages as they please. 
+
+
+
+### 5.2: Design Diagram(s) [NOTE: NEED TO UPDATE DIAGRAM. CAN BASE ON WHAT I WROTE ABOVE - JOE]
 
 ## 6. Implementation
 ### 6.1: Development Environment
