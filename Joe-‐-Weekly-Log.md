@@ -81,6 +81,25 @@ Log 11
 | ------------- | ------------- |------------- | ------------- |
 | 11/11 | Made major progress on firebase linking for M1. Used firestone to link M1 and reload progress on log in | IC | 120 |
 | 11/13 | Merged branches with finbar in class and resolved issues. Shared my work and applied firebase functionality to all other course modules. | IC | 50 |
+| 11/16-17 | Prepared for release 3. Did all Github artifacts and checked firebase functionality for our demo. Also created presentation | IC | 180 |
+
+Log 12
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+|11/20| Helped the group refine the module content and the implementation of it for modules 3-4 in class | OC | 50 |
+|11/22| Worked with group to keep working on content and how they wanted to format/implement it with firebase | OC | 50 |
+
+Log 13
+| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- |------------- | ------------- |
+| 12/2 | Planned with group our delegation for the weeks task and how to make finishing strides. Discussed some last minute improvements and things we also have to abandon | IC | 50 |
+|12/3| Worked with Finbar on refining our abstract and our poster | OC | 60 |
+|12/4-12/5| Finished up creating the whole poster. Revised abstract to our final version, added all screenshot and fixed design elements| IC | 150|
+|12/6| Met as a group to put final touches on lightning talk and our slides/application, and practice our delivery and presentation | OC | 45 |
+
+
+ 
+
 
 
 
