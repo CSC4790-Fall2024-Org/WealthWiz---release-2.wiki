@@ -1,1 +1,69 @@
-Welcome to the StudentFinanceApp wiki!
+# Final Release Report: WealthWiz
+**By Joe Fantasia, Finbar McCarron, John Djourp and Nick Spencer**
+## 1. Final Artifact Links:
+### 1.1: Final Abstract:
+WealthWiz is a mobile application that helps users learn about personal finance through 
+a gamified user experience that aims to “sneak in learning”. Through fun puzzles, daily 
+streaks, an item store, mini games and more, WealthWiz makes learning about personal finance 
+feel like a game rather than a chore. Modeled after apps like Duolingo and Brilliant, WealthWiz 
+targets a younger and broader user base than traditional financial education methods by 
+teaching through fun and interactive methods catered to deliver an enjoyable & effective 
+learning experience.
+### [1.2: Final Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/WealthWizPoster.JPG)
+### [1.3: Lightning Talk:](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/WealthWiz%20Lightning%20Talk.pptx)
+### [1.4: Project Management:](https://github.com/orgs/CSC4790-Fall2024-Org/projects/10/views/1)
+### 1.5: Final Demo Video:
+
+## 2. Requirements
+### 2.1: Key User Stories:
+
+| User Story | Status | Story Points |
+| ------------- | ------------- | ------------- |
+| As a user, I want fun/interactive gamified courses, so that I stay engaged with the app  | Met *Shallow Trench | 8 |
+| As a user, I want to create an account by signing up with my email, so that I can track my progress and return to it anytime | Met *Shallow Trench | 8 |
+| As a user, I want to see/keep track of my learning streak, so that I am encouraged to use the app regularly | Met | 3 |
+| As a user, I want access to a glossary of financial terms, so that I can look up unfamiliar words during lessons | Deferred | 5 |
+
+### [2.2: Requirements Analysis Artifact:](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Assessment-of-Stakeholders)
+Links to our "Assessment of Stakeholders" Artifact from Release 1
+
+## 3. Scope Adjustments
+Throughout our project, we had a few major scope adjustments that we made. Relatively quickly into development, we realized that our original plan of developing multiple financial courses was not realistic in a semester, so we decided to focus on one course. While we wanted to provide our users with a range of topics they could learn from, we realized that achieving that would be unrealistic in our time frame. Another scope adjustment that we made was with the target market of WealthWiz. When we first developed our vision for the app, we wanted it to be targeted for college and high school students, but around the time of release 2 changed that to simply a younger and non-finance focused market. We did not want to make someone too specific, so we had different development priorities in mind. Finally, we originally planned for 3 learning modules in our course, but realized we could develop more, so we created more content for our first course than originally intended. 
+
+
+## [4: Risks](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Risk-Identification-and-Mitigation-Plan)
+
+## 5. Design
+### 5.1: Design Narrative
+WealthWiz begins by prompting the user to either log in or register for an account. After going through one more page for each option, the data imputed by the user gets sent to the Firebase authentication service backend to provide authentication services to the user-imputed data. This interaction is either a authentication check (for the log-in), or a new data entry in the authentication and Firestone database. That information is then sent back to the application, either denying or permitting entry into the further pages. The user is then taken to a home screen, where they can either click into the item shop & friend look-up screens, or click into our first course. When the user clicks into the first course, they are taken to a course home page with the ability to complete one module. Each time the home page or any module page is loaded, there is a data sent to and from our Firestore database of how much progress that particular user/account has made on that specific course. The user can navigate between their available modules, course home page, account homepage, and subsequent general pages as they please. 
+
+
+
+### 5.2: Design Diagram(s) [NOTE: NEED TO UPDATE DIAGRAM. CAN BASE ON WHAT I WROTE ABOVE - JOE]
+
+## 6. Implementation
+### 6.1: Development Environment
+### 6.2: Implementation Challenges
+### 6.3: Code Samples
+### 6.4: User Interface
+
+## 7. Testing
+### [7.1: Test Scenarios](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Test-Scenario's)
+### [7.2: Alpha Test Results](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Alpha-Test-Results)
+### 7.3: Known Issues [NEED TO DO NEW]
+
+## 8. Future Plans for the Project
+Looking to the future, we would love to continue WealthWiz. While we know we have a very long day to go before a potential release, we truly believe in the mission of our app and think it could help many people become more financially literate. While we all have busy schedules and a lot going on this year and beyond, we have discussed continuing to develop another app and eventually try to translate the app into a releasable medium.
+
+## 9. Project Retrospective
+**A. Reflection**
+* One thing that went well was the amount of progress that we were able to make this semester, especially the second half. We completed many tasks that at first seemed too ambitious. 
+* One thing that could be improved was the pace of our work flow. Often times we would spend way more time on the project in the days leading up to the realize than during the other sprints in the semester. This caused some things to be rushed, so we could have improved the consistency with our work and not procrastinate as much.
+* Some of the lessons that we learned are: the importance of planning ahead, creating a blueprint and plan of the project before development (seen in our course/module planning and Figma UI design
+
+**B. Curriculum**
+* We found that many of the topics in 2053 were especially useful, as the class taught us how to create an Expo go project, code in VS Code, and develop our UI and CSS/JavaScript in the react native framework. The concepts of Agile development, importance of planning, and delegation from 4700 really helped us create our app and accomplish our goals.
+* Some additional topics that may be helpful to include in some of the earlier software development courses is more information on the backend aspect of application development. We all found that we struggled with this because we felt like we did not learn how to link a project to the backend like we did for front-end development. I think learning those skills in SWE or platform could be very benificial
+
+**C. Advice**
+* Our advice to the next group of students is to pick a topic/problem that you relate to and are personably be motivated to solve. We found success on our project because we all related to the mission of our app and were passionate about the subject matter. This allowed us to make great progress on our development and have an enjoyable development process. It also allowed us to generate new ideas that simply came about due to our related experiences and passion for the area!
