@@ -1,5 +1,3 @@
-Tech stack:
-
 Front end: 
 * Figma
 * Locofy
