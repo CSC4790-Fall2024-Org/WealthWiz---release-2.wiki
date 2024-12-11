@@ -1,5 +1,4 @@
 Front end: 
-
 _Figma will be used to graphically develop the UI. Locofy will be used to convert Figma screens to working code. React Native and Expo Go will be used as a cross-platform mobile app development framework_
 
 * Figma
