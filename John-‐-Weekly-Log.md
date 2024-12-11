@@ -85,3 +85,7 @@ Week 13
 | ------------- | ------------- |------------- | ------------- |
 | 11/25/24 | Worked on Poster | OC | 90 |
 | 11/30/24 | Slides and Lighting talk prep | OC | 120 |
+| 12/2/24 | Lightning talk script work | IC/OC | 100 |
+| 12/3/24 | Adjusted M4 and Quiz content as cumulative information | OC | 180 |
+| 12/5/24 | Lightning talk prep & memory game bug fixes | OC | 180 |
+| 12/6/24 | Rehearsed Lightning talk and last minute adjustments  | OC | 120 |
