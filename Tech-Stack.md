@@ -6,11 +6,13 @@ _Figma will be used to graphically develop the UI. Locofy will be used to conver
 * Locofy
 * React Native: Expo Go
 
+
 Back end: 
 
 _Firebase will be used to track/store user progress, login details, and personal information_
 
 * Firebase
+
 
 IDE:
 
@@ -18,12 +20,14 @@ _VS Code will be used as our choice of environment for developing our React Nati
 
 * VS Code
 
+
 Languages:
 
 _JavaScript and CSS are essential languages for developing the styles, components and functionality of our React Native project_
 
 * JavaScript
 * CSS
+
 
 Information source:
 
