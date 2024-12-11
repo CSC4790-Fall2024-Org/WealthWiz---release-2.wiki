@@ -21,8 +21,7 @@ learning experience.
 | ------------- | ------------- |
 | As a user, I want fun/interactive gamified courses, so that I stay engaged with the app  | Met *Shallow Trench  |
 | As a user, I want to create an account by signing up with my email, so that I can track my progress and return to it anytime  | Met *Shallow Trench |
-| 
-As a user, I want to see/keep track of my learning streak, so that I am encouraged to use the app regularly  | Met  |
+| As a user, I want to see/keep track of my learning streak, so that I am encouraged to use the app regularly  | Met  |
 | As a user, I want access to a glossary of financial terms, so that I can look up unfamiliar words during lessons  | Deferred  |
 
 ### [2.2: Requirements Analysis Artifact:](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Assessment-of-Stakeholders)
