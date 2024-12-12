@@ -42,10 +42,60 @@ WealthWiz begins by prompting the user to either log in or register for an accou
 ### 5.2: Design Diagram(s) [NOTE: NEED TO UPDATE DIAGRAM. CAN BASE ON WHAT I WROTE ABOVE - JOE]
 
 ## 6. Implementation
-### 6.1: Development Environment
+### [6.1: Development Environment](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Tech-Stack)
 ### 6.2: Implementation Challenges
+Issue #1: Git Merges.
+Arguably the biggest implementation issues we faced was merging our progress in GitHub. These issues arose for two main reasons: miscommunication and poor planning. In terms of miscommunication, one situation occurred where there were uncommitted changes to the "dev" environment, and a teammate had began developing in "dev" before the recent changes were pushed. This created a misalignment in progress, and several merge conflicts. In terms of poor planning, there were a few moments where two people would be developing the same screen in the project, and this would also create more merge conflicts. These issues were later mitigated by being more diligent about pushes, strengthening communication, and delegating tasks more effectively. 
+
+Issue #2: Figma->Locofy->React.
+From a technical standpoint, one of the biggest implementation issues was converting Figma designs to workable code. Locofy saved us a lot of time by speeding up the design process and generating helpful UI templates. However, there were a lot of issues in how the graphics would be positioned and displayed on the actual screen of the mobile device. To fix these issues, we ended up having to restructure a large portion of our UI, and follow better design processes in Figma so that the code would translate more seamlessly from Figma to JavaScript/CSS that would be usable in our React project.
+
+Issue #3: Firebase technicalities.
+In terms of Firebase implementation in our code, one major issue we faced was differentiating level progress as an immutable value from "coins" as a dispensable value. The "progress" value in Firebase would increment based on how many questions were correct per module. This variable would be used as a condition for allowing the the user to continue when completing a module and "unlocking" levels on the road map. Initially this was also used to determine how many coins a user would have since a user would get 100 coins per questions. The issue with this approach is that, when the user spends coins in the item shop, it would deduct from their level-completion progress. Therefore, we needed to create a completely separate Firebase variable named "coins" that would be incremented separately.
+
 ### 6.3: Code Samples
+Here are a few code snippets to demonstrate the implementation of the "coins" and "progress" variables
+
+```
+const updateUserProgress = async (progress, coinsEarned = 0) => {
+    const user = auth.currentUser;
+    if (user) {
+      const userDocRef = doc(db, "users", user.uid);
+
+      try {
+        const newCoins = coins + coinsEarned; //create a constant newCoins and set it to coins and increment it by coinsEarned
+        setCoins(newCoins);
+
+        await setDoc(
+          userDocRef,
+          { progress: { module2: progress }, coins: newCoins }, //update coins value in firebase dynamically
+          { merge: true }
+        );
+      } catch (error) {
+        console.error("Error updating progress:", error);
+      }
+    }
+  };
+
+  const updateCorrectCount = (isCorrect, setIsCorrect) => {
+    if (!isCorrect || isCorrect === null) {
+      setIsCorrect(true);
+      const newCorrect = correct + 1;
+      setCorrect(newCorrect);
+      const coinsEarned = 1 //creating a constant for how many coins is earned when a question is correct
+      updateUserProgress(newCorrect, coinsEarned); //adding a coinsEarned parameter
+    }
+  };
+```
+
 ### 6.4: User Interface
+![IMG_7879](https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca)
+![IMG_7880](https://github.com/user-attachments/assets/2ccb8007-a526-457c-95c1-e161c9e63e9b)
+![IMG_7881](https://github.com/user-attachments/assets/110add9e-13d2-404d-a896-cf11d351a92f)
+![IMG_7882](https://github.com/user-attachments/assets/aded2cda-e6ad-45fe-bab5-9f9b7a973af6)
+![IMG_7883](https://github.com/user-attachments/assets/4dc4e938-49d9-474e-8901-4edfd1738383)
+![IMG_7884](https://github.com/user-attachments/assets/d4ec033c-e688-4043-973e-4c885d5bcb4f)
+![IMG_7885](https://github.com/user-attachments/assets/b616f428-1850-4803-8b69-56f1e658462e)
 
 ## 7. Testing
 ### [7.1: Test Scenarios](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Test-Scenario's)
