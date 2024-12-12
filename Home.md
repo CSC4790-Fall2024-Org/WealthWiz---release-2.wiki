@@ -90,7 +90,7 @@ const updateUserProgress = async (progress, coinsEarned = 0) => {
 ```
 
 ### 6.4: User Interface
-<img src="https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca" width="200" height="200"/>
+<img src="https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca" width="260" height="560"/>
 
 ## 7. Testing
 ### [7.1: Test Scenarios](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Test-Scenario's)
