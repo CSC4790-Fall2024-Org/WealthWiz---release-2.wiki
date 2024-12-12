@@ -56,25 +56,18 @@ Week 7
 Week 8
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 10/14/24  | worked on VS code  | IC  | 45min  |
-| 10/16/24  | worked on VS code  | IC  | 45min  |
-| 10/18/24  | worked on VS code | IC  | 45min  |
-
-Week 9
-| Date | Task Description | IC / OC | Time Spent (min)|
-| ------------- | ------------- |------------- | ------------- |
 | 10/21/24  | planned out tasks  | IC  | 45min  |
 | 10/23/24  | discussed and began mapping out courses  | IC  | 45min  |
 | 10/25/24  | created new Figma screens  | IC  | 45min  |
 
-Week 10
+Week 9
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 10/28/24  | worked on Figma for Road Map  | IC  | 45min  |
 | 10/30/24  | worked on Figma for Home Screen | IC  | 45min  |
 | 10/1/24  | worked on Figma for Home Screen | IC  | 45min  |
 
-Week 11
+Week 10
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/4/24  | imported Locofy code from Figma screens  | IC  | 45min  |
@@ -83,7 +76,7 @@ Week 11
 | 11/8/24  | planned out course information structure and puzzle implementation | IC  | 45min  |
 | 11/8/24  | finalized Home Screen/Road Map screens | OC  | 4hr  |
 
-Week 12
+Week 11
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/11/24  | firebase adjustments  | IC  | 45min  |
@@ -91,14 +84,14 @@ Week 12
 | 11/15/24  | implemented new Figma screens | IC  | 45min  |
 | 11/15/24  | finished developing item store and friend search | OC  | 5hr  |
 
-Week 13
+Week 12
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 11/18/24  | small firebase backend updates  | IC  | 45min  |
 | 11/20/24  | debugging/edits | IC  | 4hrs  |
 | 11/22/24  | debugging/edits | IC  | 45min  |
 
-Week 14
+Week 13
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
 | 12/2/24  | presentation preparation  | IC  | 45min  |
