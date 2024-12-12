@@ -12,7 +12,7 @@ learning experience.
 ### [1.2: Final Poster](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/poster/WealthWizPoster.JPG)
 ### [1.3: Lightning Talk:](https://github.com/CSC4790-Fall2024-Org/final-presentation-2024/blob/main/lightning-talk/WealthWiz%20Lightning%20Talk.pptx)
 ### [1.4: Project Management:](https://github.com/orgs/CSC4790-Fall2024-Org/projects/10/views/1)
-### [1.5: Final Demo Video:](https://github.com/user-attachments/assets/d528aecd-d1ec-48d6-a98d-c0cdca74205b)
+### [1.5: Final Demo Video:](https://villanova-my.sharepoint.com/:f:/r/personal/fmccarro_villanova_edu/Documents/WealthWiz%20Final%20Demo%20Video?csf=1&web=1&e=OLgOpr)
 
 ## 2. Requirements
 ### 2.1: Key User Stories:
