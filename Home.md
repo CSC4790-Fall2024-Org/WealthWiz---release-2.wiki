@@ -41,7 +41,8 @@ WealthWiz begins by prompting the user to either log in or register for an accou
 
 
 ### 5.2: Design Diagram
-<img src="https://github.com/user-attachments/files/18105168/WealthWiz.Design.Diagram.pdf"/>
+<img src="https://github.com/user-attachments/assets/99e2f29a-47fe-406b-a94e-5b8cc1c7ca85"/>
+
 
 
 ## 6. Implementation
