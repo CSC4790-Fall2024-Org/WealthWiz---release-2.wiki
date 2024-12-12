@@ -93,14 +93,15 @@ const updateUserProgress = async (progress, coinsEarned = 0) => {
 <img src="https://github.com/user-attachments/assets/aded2cda-e6ad-45fe-bab5-9f9b7a973af6" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/4dc4e938-49d9-474e-8901-4edfd1738383" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/b616f428-1850-4803-8b69-56f1e658462e" width="250" height="540"/>
+<img src="https://github.com/user-attachments/assets/d4ec033c-e688-4043-973e-4c885d5bcb4f" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/2ccb8007-a526-457c-95c1-e161c9e63e9b" width="250" height="540"/>
-<img src="https://github.com/user-attachments/assets/d4ec033c-e688-4043-973e-4c885d5bcb4f" width="250" height="540"/>
 
 ## 7. Testing
 ### [7.1: Test Scenarios](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Test-Scenario's)
 ### [7.2: Alpha Test Results](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Alpha-Test-Results)
-### 7.3: Known Issues [NEED TO DO NEW]
+### 7.3: Known Issues
+No known Bugs.
 
 ## 8. Future Plans for the Project
 Looking to the future, we would love to continue WealthWiz. While we know we have a very long day to go before a potential release, we truly believe in the mission of our app and think it could help many people become more financially literate. While we all have busy schedules and a lot going on this year and beyond, we have discussed continuing to develop another app and eventually try to translate the app into a releasable medium.
