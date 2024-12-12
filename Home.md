@@ -54,7 +54,7 @@ Issue #3: Firebase technicalities.
 In terms of Firebase implementation in our code, one major issue we faced was differentiating level progress as an immutable value from "coins" as a dispensable value. The "progress" value in Firebase would increment based on how many questions were correct per module. This variable would be used as a condition for allowing the the user to continue when completing a module and "unlocking" levels on the road map. Initially this was also used to determine how many coins a user would have since a user would get 100 coins per questions. The issue with this approach is that, when the user spends coins in the item shop, it would deduct from their level-completion progress. Therefore, we needed to create a completely separate Firebase variable named "coins" that would be incremented separately.
 
 ### 6.3: Code Samples
-Here are a few code snippets to demonstrate the implementation of the "coins" and "progress" variables
+Here are two code snippets to demonstrate the implementation of "coins" and "progress" with Firebase
 
 ```
 const updateUserProgress = async (progress, coinsEarned = 0) => {
@@ -76,7 +76,8 @@ const updateUserProgress = async (progress, coinsEarned = 0) => {
       }
     }
   };
-
+```
+```
   const updateCorrectCount = (isCorrect, setIsCorrect) => {
     if (!isCorrect || isCorrect === null) {
       setIsCorrect(true);
@@ -89,13 +90,7 @@ const updateUserProgress = async (progress, coinsEarned = 0) => {
 ```
 
 ### 6.4: User Interface
-![IMG_7879](https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca)
-![IMG_7880](https://github.com/user-attachments/assets/2ccb8007-a526-457c-95c1-e161c9e63e9b)
-![IMG_7881](https://github.com/user-attachments/assets/110add9e-13d2-404d-a896-cf11d351a92f)
-![IMG_7882](https://github.com/user-attachments/assets/aded2cda-e6ad-45fe-bab5-9f9b7a973af6)
-![IMG_7883](https://github.com/user-attachments/assets/4dc4e938-49d9-474e-8901-4edfd1738383)
-![IMG_7884](https://github.com/user-attachments/assets/d4ec033c-e688-4043-973e-4c885d5bcb4f)
-![IMG_7885](https://github.com/user-attachments/assets/b616f428-1850-4803-8b69-56f1e658462e)
+<img src="https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca" width="200" height="200"/>
 
 ## 7. Testing
 ### [7.1: Test Scenarios](https://github.com/CSC4790-Fall2024-Org/WealthWiz---release-2/wiki/Release-3-%E2%80%90-Test-Scenario's)
