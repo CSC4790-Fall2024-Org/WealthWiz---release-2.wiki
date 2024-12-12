@@ -92,9 +92,9 @@ const updateUserProgress = async (progress, coinsEarned = 0) => {
 ### 6.4: User Interface
 <img src="https://github.com/user-attachments/assets/aded2cda-e6ad-45fe-bab5-9f9b7a973af6" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/4dc4e938-49d9-474e-8901-4edfd1738383" width="250" height="540"/>
+<img src="https://github.com/user-attachments/assets/b616f428-1850-4803-8b69-56f1e658462e" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/772d1e20-449d-41ba-b2fa-6243752525ca" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/2ccb8007-a526-457c-95c1-e161c9e63e9b" width="250" height="540"/>
-<img src="https://github.com/user-attachments/assets/b616f428-1850-4803-8b69-56f1e658462e" width="250" height="540"/>
 <img src="https://github.com/user-attachments/assets/d4ec033c-e688-4043-973e-4c885d5bcb4f" width="250" height="540"/>
 
 ## 7. Testing
